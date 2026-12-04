@@ -20,7 +20,7 @@
     "lib/twilio/available_phone_numbers/toll_free.ex": "53e688d2bbc2e537ffdbe08a6ae3bf8d892e00c97fe4aca4ce6c6eaac26c0eaf",
     "lib/twilio/available_phone_numbers/voip.ex": "61053c7328863ee60483e262770265528251b4deaf0cdf5e2faf2c0747be7021",
     "lib/twilio/balance.ex": "f3a2f9f646804d80f75240fc3e61fcef7de98deed71ced4dc473ead3a46df1c2",
-    "lib/twilio/calls.ex": "817970cf477e6ea2c1d27dda5a6e1c16ad2a6d86a3735f026743fa19e3df9d0e",
+    "lib/twilio/calls.ex": "3c638c137bcff3163302ab881d76f2683c254c2cc5c9a6d98dffda5ba894eedb",
     "lib/twilio/calls/events.ex": "65684dc18f4f807777572c8711725a3f1654cefcc7fc6dc5ba35fe61cb15d174",
     "lib/twilio/calls/notifications.ex": "8cda9a5976f37b1a5a12029895806e2e29d963cb15efd8bbc3a969f9734fd6f7",
     "lib/twilio/calls/payments.ex": "6beeb455a42ec0c243d41c3136e8d65b369089bdfeeb77e664b23feb84d71a15",
