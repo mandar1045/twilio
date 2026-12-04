@@ -17,6 +17,7 @@ defmodule Twilio.Calls do
       {:byoc, "Byoc", :body},
       {:call_reason, "CallReason", :body},
       {:call_token, "CallToken", :body},
+      {:caller_display_name, "CallerDisplayName", :body},
       {:caller_id, "CallerId", :body},
       {:client_notification_url, "ClientNotificationUrl", :body},
       {:fallback_method, "FallbackMethod", :body},
@@ -69,6 +70,7 @@ defmodule Twilio.Calls do
     * `byoc` - The SID of a BYOC (Bring Your Own Carrier) trunk to route this call with. Note that `byoc` is only meaningful when `to` is a phone number; it will otherwise be ignored. (Beta)
     * `call_reason` - The Reason for the outgoing call. Use it to specify the purpose of the call that is presented on the called party's phone. (Branded Calls Beta)
     * `call_token` - A token string needed to invoke a forwarded call. A call_token is generated when an incoming call is received on a Twilio number. Pass an incoming call's call_token value to a forwarded call via the call_token parameter when creating a new call. A forwarded call should bear the same CallerID of the original incoming call.
+    * `caller_display_name` - The name that populates the display name in the From header. Must be between 2 and 255 characters after leading and trailing whitespace is removed, and cannot contain control characters or unpaired surrogates. An empty value is treated as not provided. Only applicable for calls to a SIP address; an invalid value returns a 400 error.
     * `caller_id` - The phone number, SIP address, or Client identifier that made this call. Phone numbers are in [E.164 format](https://wwnw.twilio.com/docs/glossary/what-e164) (e.g., +16175551212). SIP addresses are formatted as `name@company.com`.
     * `client_notification_url` - The URL that we should use to deliver `push call notification`.
     * `fallback_method` - The HTTP method that we should use to request the `fallback_url`. Can be: `GET` or `POST` and the default is `POST`. If an `application_sid` parameter is present, this parameter is ignored.
